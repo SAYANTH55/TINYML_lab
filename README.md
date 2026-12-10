@@ -8,3 +8,5 @@ Repository for TinyML lab exercises and experiments.
 - `lab-3`
 - `lab-4`
 - `lab-5-6`
+- `lab-7`
+- `lab-8`
